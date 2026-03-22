@@ -223,8 +223,7 @@ tbody tr:hover {
 /* RESPONSIVE */
 @media (max-width: 600px) {
   .list {
-    min-width: 500px;
-    margin-left: -10px;
+    overflow: auto;
   }
 
   tbody tr {
