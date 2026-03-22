@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CashFlow</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1 class="title">Catatan Keuanganmu</h1>
+
+    <div class="summary">
+      <div id="total-masuk">Total Pemasukan: Rp 0</div>
+      <div id="total-keluar">Total Pengeluaran: Rp 0</div>
+      <div id="total-saldo">Saldo: Rp 0</div>
+    </div>
+
+    <!-- baru table -->
+    <!-- FORM INPUT -->
+    <section class="input_group">
+      <form id="form-keuangan">
+        <input type="text" id="deskripsi" placeholder="Masukkan deskripsi" />
+
+        <input type="number" id="jumlah" placeholder="Masukkan jumlah uang" />
+
+        <select id="tipe">
+          <option value="">-- Pilih Tipe --</option>
+          <option value="Masuk">Pemasukan</option>
+          <option value="Keluar">Pengeluaran</option>
+        </select>
+
+        <button type="submit" id="btnTambah">Tambah</button>
+      </form>
+    </section>
+
+    <!-- TABLE DATA -->
+    <div class="list">
+      <table>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Jumlah</th>
+            <th>Deskripsi</th>
+            <th>Status</th>
+            <th>Tanggal</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="list-data"></tbody>
+      </table>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
